@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة الضاد | اليوم العالمي للغة العربية — ثانوية عمرة بنت عبدالرحمن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي والتنقل -->
+  <header class="site-header">
+    <div class="container navbar">
+      <div class="brand">
+        <img src="logo.png.webp" alt="شعار منصة الضاد" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-title">منصة الضاد</span>
+          <span class="brand-sub">اليوم العالمي للغة العربية • ثانوية عمرة بنت عبدالرحمن</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <button class="nav-btn active" data-target="home">الرئيسية وأهمية العربية</button>
+        <button class="nav-btn" data-target="authors">أعلام المؤلفين</button>
+        <button class="nav-btn" data-target="books">خزانة الكتب</button>
+        <button class="nav-btn" data-target="quiz">الاختبار التفاعلي</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- القسم الأول: الرئيسية وأهمية اللغة العربية -->
+    <section id="home" class="page-section active">
+      <div class="hero">
+        <div class="container hero-content">
+          <span class="badge">مبادرة تقنية وثقافية • ثانوية عمرة بنت عبدالرحمن</span>
+          <h1>العربية: وعاء الحضارة، وأفق المستقبل الرقمي</h1>
+          <p class="hero-desc">
+            منصة رقمية تفاعلية تُبرز المكانة الحضارية والعلمية للغة العربية، وتستعرض سِيَر أبرز مؤلفيها وكنوز مؤلفاتها، 
+            مُبرهنةً على قدرة لغة الضاد على مواكبة عصر البرمجة والذكاء الاصطناعي والتحول الرقمي.
+          </p>
+
+          <!-- بطاقة التعريف الرسمية بالمشروع والمشرفة والطالبة -->
+          <div class="official-meta-card">
+            <div class="meta-box">
+              <span class="meta-label">المدرسة</span>
+              <span class="meta-value">ثانوية عمرة بنت عبدالرحمن</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">إشراف</span>
+              <span class="meta-value">أ. حنان الصبحي</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">إعداد وتطوير</span>
+              <span class="meta-value">جود عماد • الصف 2/2</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="switchSection('books')">استكشف خزانة الكتب</button>
+            <button class="btn btn-outline" onclick="switchSection('quiz')">اختبر معرفتك اللغوية</button>
+          </div>
+
+          <!-- بطاقة الحكمة والاقتباس المتجدد -->
+          <div class="quote-box">
+            <div class="quote-header">
+              <span>إشراقة أدبية متجددة</span>
+              <button id="new-quote-btn" class="quote-refresh" title="اقتباس جديد">↻ اقتباس آخر</button>
+            </div>
+            <blockquote id="quote-text">«إِنَّ الَّذِي مَلَأَ اللُّغَاتِ مَحَاسِنًا جَعَلَ الجَمَالَ وَسِرَّهُ فِي الضَّادِ»</blockquote>
+            <cite id="quote-author">— أحمد شوقي</cite>
+          </div>
+        </div>
+      </div>
+
+      <!-- فقرات تحليلية معمقة حول أهمية اللغة العربية -->
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>لماذا تُعدُّ اللغة العربية ركيزةً معرفيةً وحضارية؟</h2>
+          <p>قراءة شاملة في أبعاد اللغة العربية الدينية، والتاريخية، والجمالية، والتقنية</p>
+        </div>
+
+        <div class="importance-grid">
+          <article class="essay-card">
+            <div class="card-tag">01 • الهوية والبيان</div>
+            <h3>وعاء الهوية وثراء الاشتقاق</h3>
+            <p>
+              تُشكّل اللغة العربية الأساس الجامع للهوية الثقافية والحضارية، وقد اكتسبت خلودها وحيويتها بكونها لغة القرآن الكريم. 
+              وتمتاز العربية بنظام اشتقاقي فريد يتيح توليد عشرات المفردات الدقيقة من جذر لغوي واحد، مما يمنح المتحدث والكاتب 
+              قدرة فائقة على التعبير عن أدق الفروق الشعورية والفلسفية والعلمية دون غموض أو تكرار.
+            </p>
+          </article>
+
+          <article class="essay-card">
+            <div class="card-tag">02 • الريادة العلمية</div>
+            <h3>لغة العلم والترجمة والابتكار</h3>
+            <p>
+              على مدى قرون طويلة، كانت اللغة العربية اللغة الأولى للبحث العلمي في العالم؛ ففي بغداد وقرطبة والقاهرة ودمشق، 
+              نُقلت علوم اليونان والهند وفارس إلى العربية، ثم أبدع العلماء المسلمون مؤلفات تأسيسية في الطب، والرياضيات، والجبر، 
+              والبصريات، والفلك، فبقيت مصطلحاتها شاهدة في اللغات العالمية حتى اليوم.
+            </p>
+          </article>
+
+          <article class="essay-card">
+            <div class="card-tag">03 • المرونة والاستيعاب</div>
+            <h3>عبقرية النحو والبلاغة والتجديد</h3>
+            <p>
+              لا يقتصر جمال العربية على موسيقاها الشعرية وصورها البلاغية فحسب، بل يمتد إلى دقة بنائها النحوي الذي يضبط المعنى 
+              بحركة الإعراب. وبفضل آليات القياس والتعريب والنحت، استطاعت العربية استيعاب مستجدات العلوم الحديثة والتقنية، 
+              لتظل لغةً حيّةً متجددة تجمع بين أصالة الجذور وحداثة العصر.
+            </p>
+          </article>
+
+          <article class="essay-card">
+            <div class="card-tag">04 • التحول الرقمي</div>
+            <h3>العربية في عصر البرمجة والذكاء الاصطناعي</h3>
+            <p>
+              يمثل إثراء المحتوى الرقمي العربي وتطوير البرمجيات الداعمة للغة العربية أولوية استراتيجية في رؤيتنا التعليمية. 
+              إن توظيف أدوات التطوير الحديثة لبناء منصات ثقافية ومعاجم تفاعلية يعزز حضور لغتنا في الفضاء الرقمي، 
+              ويُكسب الجيل الجديد اعتزازاً بلغته مقروناً بأحدث مهارات العصر التقنية.
+            </p>
+          </article>
+        </div>
+
+        <!-- إحصائيات وأرقام دالة -->
+        <div class="stats-bar">
+          <div class="stat-item">
+            <span class="stat-number">+400 مليون</span>
+            <span class="stat-label">متحدث باللغة العربية حول العالم</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">12.3 مليون</span>
+            <span class="stat-label">كلمة وجذر محتمل في معجمها الواسع</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">28 حرفاً</span>
+            <span class="stat-label">تتفرد بينها بحرف «الضاد»</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">1973 م</span>
+            <span class="stat-label">اعتمادها لغة رسمية في الأمم المتحدة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثاني: أعلام المؤلفين -->
+    <section id="authors" class="page-section">
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>أعلام المؤلفين والأدباء</h2>
+          <p>نخبة من العقول التي صاغت الوجدان العربي وأسست علوم اللغة والأدب والرواية</p>
+        </div>
+
+        <div class="controls-bar">
+          <input type="text" id="author-search" class="search-input" placeholder="ابحث باسم المؤلف أو مجاله (مثال: الجاحظ، النحو، الرواية)..." />
+          <div class="filter-group" id="author-filters">
+            <button class="filter-btn active" data-era="all">جميع العصور</button>
+            <button class="filter-btn" data-era="تراثي">العصر التراثي</button>
+            <button class="filter-btn" data-era="حديث">العصر الحديث</button>
+          </div>
+        </div>
+
+        <div id="authors-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- القسم الثالث: خزانة الكتب المشهورة -->
+    <section id="books" class="page-section">
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>خزانة الكتب الخالدة</h2>
+          <p>مؤلفات شكّلت علامات فارقة في المكتبة العربية — اضغط على أي كتاب لقراءة التحليل والاقتباس</p>
+        </div>
+
+        <div class="controls-bar">
+          <input type="text" id="book-search" class="search-input" placeholder="ابحث باسم الكتاب أو المؤلف..." />
+          <div class="filter-group" id="book-filters">
+            <button class="filter-btn active" data-category="all">الكل</button>
+            <button class="filter-btn" data-category="الأدب والبلاغة">الأدب والبلاغة</button>
+            <button class="filter-btn" data-category="اللغة والنحو">اللغة والنحو</button>
+            <button class="filter-btn" data-category="الرواية والسيرة">الرواية والسيرة</button>
+          </div>
+        </div>
+
+        <div id="books-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- القسم الرابع: الاختبار التفاعلي -->
+    <section id="quiz" class="page-section">
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>التحدي اللغوي والأدبي التفاعلي</h2>
+          <p>اختبر معلوماتك في روائع الكتب العربية، وأعلام الأدب، وجماليات اللغة</p>
+        </div>
+
+        <div class="quiz-container" id="quiz-box">
+          <div class="quiz-progress">
+            <span id="quiz-counter">السؤال 1 من 6</span>
+            <span id="quiz-score-live">النقاط: 0</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+
+          <h3 id="question-text" class="question-title">جاري تحميل السؤال...</h3>
+          <div id="options-list" class="options-grid"></div>
+          <div id="feedback-box" class="feedback-box hidden"></div>
+
+          <div class="quiz-footer">
+            <button id="next-question-btn" class="btn btn-primary hidden">السؤال التالي ←</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة منبثقة (Modal) لعرض تفاصيل الكتاب كاملة -->
+  <div id="book-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="close-modal" class="modal-close" aria-label="إغلاق">✕</button>
+      <span id="modal-category" class="card-tag">التصنيف</span>
+      <h2 id="modal-title">عنوان الكتاب</h2>
+      <p id="modal-author" class="modal-subtitle">المؤلف</p>
+      <div class="modal-divider"></div>
+      <h4>نبذة تحليلية وأهمية الكتاب:</h4>
+      <p id="modal-summary" class="modal-body-text"></p>
+      <div class="modal-quote">
+        <strong>مقتطف من الكتاب:</strong>
+        <p id="modal-excerpt"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- تذييل الصفحة الرسمي -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <strong>منصة الضاد الرقمية</strong> • ثانوية عمرة بنت عبدالرحمن • إشراف: <strong>أ. حنان الصبحي</strong>
+      </div>
+      <div class="footer-note">
+        إعداد الطالبة: <strong>جود عماد (2/2)</strong> • بُرمج في VS Code
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,717 @@
+/* =========================================
+   1. متغيرات الهوية البصرية المعتمدة
+   ========================================= */
+:root {
+  --primary: #0F4C3A;       /* الأخضر الزمردي الداكن */
+  --primary-dark: #093327;
+  --secondary: #D4AF37;     /* الذهبي التراثي الدافئ */
+  --secondary-light: #F3E9C6;
+  --bg-light: #FBF9F4;      /* العاجي الورقي */
+  --surface: #FFFFFF;
+  --text-dark: #1A1E1C;     /* الأسود الفحمي */
+  --text-muted: #525B56;
+  --border-color: #E3DEC9;
+  --shadow-sm: 0 4px 14px rgba(15, 76, 58, 0.06);
+  --shadow-md: 0 10px 30px rgba(15, 76, 58, 0.12);
+  --radius: 14px;
+  --font-ui: 'Cairo', sans-serif;
+  --font-literary: 'Amiri', serif;
+}
+
+/* =========================================
+   2. الإعدادات العامة والتنسيق الأساسي
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   3. الشريط العلوي والتنقل والشعار
+   ========================================= */
+.site-header {
+  background-color: var(--surface);
+  border-bottom: 2px solid var(--secondary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo-img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--secondary);
+  flex-shrink: 0;
+  background: var(--bg-light);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1.5px solid transparent;
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nav-btn:hover {
+  border-color: var(--secondary);
+  color: var(--primary);
+}
+
+.nav-btn.active {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+/* =========================================
+   4. التحكم في عرض الأقسام (SPA)
+   ========================================= */
+main {
+  flex: 1;
+}
+
+.page-section {
+  display: none;
+  animation: fadeIn 0.4s ease;
+}
+
+.page-section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   5. الواجهة الرئيسية وبطاقة البيانات الرسمية
+   ========================================= */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #FFFFFF;
+  padding: 55px 0 50px;
+  border-bottom: 4px solid var(--secondary);
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 900px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(212, 175, 55, 0.18);
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  padding: 5px 16px;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-family: var(--font-literary);
+  font-size: 2.6rem;
+  line-height: 1.35;
+  margin-bottom: 16px;
+  color: #FFFFFF;
+}
+
+.hero-desc {
+  font-size: 1.06rem;
+  color: #E6ECE9;
+  margin-bottom: 24px;
+}
+
+.official-meta-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  background: rgba(251, 249, 244, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 26px;
+  text-align: right;
+}
+
+.meta-box {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 8px;
+}
+
+.meta-label {
+  font-size: 0.78rem;
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+.meta-value {
+  font-size: 0.98rem;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 34px;
+}
+
+.btn {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--secondary);
+  color: var(--text-dark);
+}
+
+.btn-primary:hover {
+  background-color: #e3c14d;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--secondary);
+  color: #FFFFFF;
+}
+
+.btn-outline:hover {
+  background-color: rgba(212, 175, 55, 0.15);
+}
+
+.quote-box {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: var(--radius);
+  padding: 22px 26px;
+  text-align: right;
+}
+
+.quote-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--secondary);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.quote-refresh {
+  background: transparent;
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  padding: 4px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.quote-refresh:hover {
+  background: var(--secondary);
+  color: var(--text-dark);
+}
+
+.quote-box blockquote {
+  font-family: var(--font-literary);
+  font-size: 1.45rem;
+  color: #FFFFFF;
+  margin-bottom: 6px;
+}
+
+.quote-box cite {
+  font-style: normal;
+  font-size: 0.92rem;
+  color: #D6E0DC;
+}
+
+/* =========================================
+   6. الأقسام والبطاقات التحليلية
+   ========================================= */
+.section-block {
+  padding: 55px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-family: var(--font-literary);
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.importance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  margin-bottom: 45px;
+}
+
+.essay-card {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.essay-card:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--secondary);
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--secondary-light);
+  padding: 3px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.essay-card h3 {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.essay-card p {
+  font-size: 0.96rem;
+  color: var(--text-dark);
+  text-align: justify;
+}
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--secondary);
+  border-radius: var(--radius);
+  padding: 26px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.stat-label {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* =========================================
+   7. البحث والفلترة وبطاقات المؤلفين والكتب
+   ========================================= */
+.controls-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 260px;
+  padding: 12px 18px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 10px;
+  font-family: var(--font-ui);
+  font-size: 0.98rem;
+  background: var(--surface);
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.filter-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: var(--surface);
+  border: 1.5px solid var(--border-color);
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: var(--secondary);
+}
+
+.filter-btn.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 24px;
+}
+
+.item-card {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.25s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--secondary);
+}
+
+.item-card h3 {
+  font-family: var(--font-literary);
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.item-meta {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.item-desc {
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.item-highlight {
+  background: var(--bg-light);
+  border-right: 3px solid var(--secondary);
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.card-action-btn {
+  width: 100%;
+  background: var(--primary);
+  color: #FFFFFF;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card-action-btn:hover {
+  background: var(--primary-dark);
+}
+
+/* =========================================
+   8. الاختبار التفاعلي (Quiz)
+   ========================================= */
+.quiz-container {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.quiz-progress {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background: var(--bg-light);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 26px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--secondary);
+  transition: width 0.35s ease;
+}
+
+.question-title {
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  margin-bottom: 22px;
+}
+
+.options-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.option-btn {
+  text-align: right;
+  background: var(--bg-light);
+  border: 1.5px solid var(--border-color);
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #F1F5F3;
+}
+
+.option-btn.correct {
+  background: #DFF3E7;
+  border-color: #198754;
+  color: #0F5132;
+}
+
+.option-btn.wrong {
+  background: #FBE4E6;
+  border-color: #DC3545;
+  color: #842029;
+}
+
+.feedback-box {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--secondary-light);
+  border-right: 4px solid var(--secondary);
+  font-size: 0.95rem;
+}
+
+.quiz-footer {
+  margin-top: 22px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* =========================================
+   9. النافذة المنبثقة (Modal) والتذييل
+   ========================================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 25, 20, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 200;
+}
+
+.modal-card {
+  background: var(--surface);
+  max-width: 640px;
+  width: 100%;
+  border-radius: var(--radius);
+  padding: 32px;
+  position: relative;
+  border-top: 5px solid var(--secondary);
+  box-shadow: var(--shadow-md);
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: var(--bg-light);
+  border: 1px solid var(--border-color);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.modal-card h2 {
+  font-family: var(--font-literary);
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.modal-subtitle {
+  color: var(--text-muted);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.modal-divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 14px 0;
+}
+
+.modal-body-text {
+  margin: 10px 0 18px;
+  text-align: justify;
+}
+
+.modal-quote {
+  background: var(--bg-light);
+  border-right: 4px solid var(--primary);
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-family: var(--font-literary);
+  font-size: 1.2rem;
+}
+
+.site-footer {
+  background: var(--primary-dark);
+  color: #E6ECE9;
+  padding: 22px 0;
+  margin-top: 40px;
+  border-top: 3px solid var(--secondary);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2rem; }
+  .navbar { justify-content: center; text-align: center; }
+}
